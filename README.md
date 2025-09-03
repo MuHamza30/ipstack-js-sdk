@@ -24,13 +24,10 @@ Check out all the widely used API calls with the necessary parameters in the Sta
 
 ## Install the Package
 
-Run the following command from your project directory to install the package from npm:
+Add the following reference to instakk the package:
 
-```bash
-npm install ipstack-api-wrapper@1.0.0
-```
+"https://github.com/MuHamza30/ipstack-js-sdk#"
 
-For additional package details, see the [Npm page for the ipstack-api-wrapper@1.0.0 npm](https://www.npmjs.com/package/ipstack-api-wrapper/v/1.0.0).
 
 ## Initialize the API Client
 
